@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>flores para você 🌷</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Quicksand:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="assets/audio/get_you.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Mute/Unmute Button -->
+    <button id="mute-btn" class="hidden">
+        <svg id="icon-unmute" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="icon icon-volume-2">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        </svg>
+        <svg id="icon-mute" class="hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="1" y1="1" x2="23" y2="23"></line>
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+    </button>
+
+    <!-- Particle Container -->
+    <div id="particles-container"></div>
+
+    <!-- Screen 1: Landing -->
+    <section id="landing-screen" class="screen">
+        <div class="background-gradient"></div>
+        <div class="content">
+            <h1 class="landing-text">flores para você 🌷</h1>
+            <div class="flower-container" id="flower-btn">
+                <img src="assets/images/single_tulip.png" alt="Single Tulip" class="single-tulip anim-sway" />
+                <div class="tap-hint">toque na flor</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screen 2: Main Romantic Section -->
+    <section id="main-screen" class="screen hidden">
+        <div class="parallax-bg" style="background-image: url('assets/images/tulip_field.png');"></div>
+        <div class="glass-overlay"></div>
+
+        <div class="message-container hidden-message">
+            <p class="romantic-text">
+                My love for you began...
+            </p>
+            <div id="love-counter" class="counter-text"></div>
+
+            <div class="photos-section hidden-photos">
+                <div class="photo-card" style="background: url('assets/images/IMG_6750.jpg') center/cover;">
+                </div>
+                <div class="photo-card" style="background: url('assets/images/IMG_2085.jpg') center/cover;">
+                </div>
+                <div class="photo-card"
+                    style="background: url('assets/images/833D17B9-5170-4F3B-8EDB-EAAEBC71C78B.jpg') center/cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
